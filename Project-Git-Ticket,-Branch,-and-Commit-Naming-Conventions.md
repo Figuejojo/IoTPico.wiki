@@ -6,18 +6,18 @@ This section outlines the conventions used for naming Git tickets, branches, and
 
 ---
 <a  name="TBNC"></a>
-## Ticket and Branch Naming Convention
+# Ticket and Branch Naming Convention
 
-#### Tickets:
+**Tickets:**
 - **Format**: `[TYPE]-[ID]: [[AreaAbbreviation]] [Short Description]`
 - **Example (Ticket)**: `FEATURE-1234: [SB] Add WiFi module support`
 
-#### Branches:
+**Branches:**
 - **Format**: `btype/[TYPE]-[ID]: [[AreaAbbreviation]] [Short Description]`.
 - **Example (Branch)**: `feature/FEATURE-1234: [SB] Add WiFi module support`.
 - [**Squash Commits**](#FSC): Before merging, squash all commits into one final commit with the format.
 
-### Components:
+## Components:
 
 - **[btype/](#BTYPE)**:  
     - The prefix indicating the branch type (e.g., `feature/`, `hotfix/`, `dev/`, `bugfix/`, `config/`).
@@ -39,7 +39,7 @@ This section outlines the conventions used for naming Git tickets, branches, and
 ---
 
 <a  name="BTYPE"></a>
-### Branch Type List (btype)
+## Branch Type List (btype)
 
 - **feature/**: For new features or enhancements.
     - Example: `feature/FEATURE-1234: [SB] Add WiFi module support`
@@ -57,7 +57,7 @@ This section outlines the conventions used for naming Git tickets, branches, and
     - Example: `config/FEATURE-1234: [SB] Update build scripts`
 
 <a  name="TYPE"></a>
-### Task Types (TYPE List)
+## Task Types (TYPE List)
 
 - **FEATURE**: A new feature or enhancement to the project.
 - **BUGFIX**: A fix for a bug or issue in the project.
@@ -68,11 +68,11 @@ This section outlines the conventions used for naming Git tickets, branches, and
 ---
 
 <a  name="CNC"></a>
-## Commit Naming Convention
+# Commit Naming Convention
 
 To maintain a clean and consistent history, follow these guidelines for commit messages.
 
-### During Development:
+## During Development:
 - Make **descriptive, incremental commits** as needed (e.g., for major milestones or significant changes).
 - Example:
     - `feat: Initial implementation of WiFi module`
@@ -80,7 +80,7 @@ To maintain a clean and consistent history, follow these guidelines for commit m
     - `doc: Update WiFi module documentation`
 
 <a  name="FSC"></a>
-### Final Squash Commit:
+## Final Squash Commit:
 Once development is complete and ready for final integration:
 - **Format**: `[TYPE]-[ID] [AreaAbbreviation]: [Short Description] - [More Info]`
     - Example: `FEATURE-1234 [SB]: Add WiFi module support -`
@@ -92,7 +92,7 @@ This single, **squashed commit** encapsulates all changes related to the task, e
 
 ---
 
-## Notes:
+# Notes:
 - The **ticket name** and **branch name** should always match in format.
 - Abbreviations are used to identify the area or project the task is related to (e.g., `[SB]` for the SandBox project).
 - Branch names include a `btype/` prefix, reflecting the purpose of the branch (e.g., `feature/`, `hotfix/`, `dev/`).
@@ -104,7 +104,7 @@ This combined structure allows developers to easily understand the flow of tasks
 
 ---
 <a  name="ABB"></a>
-## Area Abbreviations (Area)
+# Area Abbreviations (Area)
 
 - **LIB**: Libraries
 - **TST**: Tests
