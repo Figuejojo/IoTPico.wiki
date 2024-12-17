@@ -1,7 +1,7 @@
 # Objective
 The PicoIoT project is a modular, scalable, and maintainable development framework designed for the Raspberry Pi Pico W. It focuses on a library-centric architecture, where core libraries (e.g., for sensors, actuators, communication) are reusable across multiple projects. The project uses FreeRTOS for multitasking and unit testing to ensure reliability and maintainability. The goal is to provide a flexible, testable baseline for various IoT-based projects.
 
-## Structure
+# Structure
 ```
 IoTPico/
 ├── libs/                         # Core reusable libraries
