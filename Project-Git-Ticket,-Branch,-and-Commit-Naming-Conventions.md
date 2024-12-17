@@ -64,7 +64,7 @@ This section outlines the conventions used for naming Git tickets, branches, and
 - **CHORE**: Non-feature tasks, such as refactoring, updating documentation, or cleaning up the codebase.
 - **IMPROVE**: Tasks aimed at improving performance, efficiency, or other non-functional aspects of the project.
 - **TEST**: Tasks related to writing, updating, or fixing tests.
-
+-**CICD**: Tasks related to CI/CD
 ---
 
 <a  name="CNC"></a>
